@@ -1,0 +1,20 @@
+server:
+  port: 8090
+  servlet:
+    context-path: /
+
+spring:
+  datasource:
+    driver-class-name: net.sf.log4jdbc.sql.jdbcapi.DriverSpy
+    url: jdbc:log4jdbc:sqlserver://222.112.162.227:1433;databasename=modubiz;encrypt=true;trustServerCertificate=true
+    username: modu
+    password: modu!@#
+
+mybatis:
+  config-location: classpath:config/mybatis-config.xml #??
+  mapper-locations: classpath*:mapper/*.xml            #??
+
+openapi:
+  service:
+    key: '4aNfCZibMImmx4Wv1LohOcPFJ%2BqGscvK6ta9hCNnGvN1g7ry6jnKT%2F4Tm1IaGMxLlxOkmDK83qiF0QgkKuTM0Q%3D%3D'
+    url: 'http://apis.data.go.kr/'
